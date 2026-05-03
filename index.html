@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website segala keperluan dalam hitungan menit. Drag-and-drop builder. AI-powered.">
+    <title>Stela Investama Digital - Website Builder</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- WhatsApp Float -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/floating-whatsapp-button-widget@1.0.0/dist/index.css">
+    
+    <style>
+        /* ============================================
+           STELA DESIGN SYSTEM v2.0 - DARK MODE
+           ============================================ */
+        
+        :root {
+            /* Background */
+            --bg-primary: #0A0A0F;
+            --bg-secondary: #12121A;
+            --bg-tertiary: #1A1A25;
+            --bg-elevated: #222230;
+            
+            /* Accent */
+            --accent-primary: #8B5CF6;
+            --accent-secondary: #EC4899;
+            --accent-gradient: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+            --accent-glow: 0 0 40px rgba(139, 92, 246, 0.3);
+            
+            /* Text */
+            --text-primary: #E8E8ED;
+            --text-secondary: #A0A0B0;
+            --text-tertiary: #6B6B7B;
+            
+            /* Border */
+            --border-subtle: rgba(255, 255, 255, 0.05);
+            --border-default: rgba(255, 255, 255, 0.1);
+            --border-strong: rgba(255, 255, 255, 0.2);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 40px 24px;
+        }
+        
+        /* HEADER */
+        header {
+            padding: 24px 0;
+            border-bottom: 1px solid var(--border-default);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .header-buttons {
+            display: flex;
+            gap: 16px;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 24px;
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 12px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        
+        .btn-primary {
+            background: var(--accent-gradient);
+            color: white;
+            box-shadow: var(--accent-glow);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 60px rgba(139, 92, 246, 0.5);
+        }
+        
+        .btn-secondary {
+            background: var(--bg-tertiary);
+            color: var(--text-primary);
+            border: 1px solid var(--border-default);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--bg-elevated);
+            border-color: var(--border-strong);
+        }
+        
+        /* HERO SECTION */
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(48px, 8vw, 80px);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+        
+        /* BENTO GRID */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            padding: 60px 0;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .bento-card {
+            background: var(--bg-tertiary);
+            border: 1px solid var(--border-default);
+            border-radius: 16px;
+            padding: 32px;
+            transition: all 0.3s ease;
+        }
+        
+        .bento-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--border-strong);
+            box-shadow: var(--accent-glow);
+        }
+        
+        .bento-card h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: var(--text-primary);
+        }
+        
+        .bento-card p {
+            color: var(--text-secondary);
+        }
+        
+        /* FEATURES ICONS */
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 24px;
+        }
+        
+        /* FOOTER */
+        footer {
+            padding: 40px 0;
+            text-align: center;
+            border-top: 1px solid var(--border-default);
+            margin-top: 60px;
+        }
+        
+        footer p {
+            color: var(--text-tertiary);
+            font-size: 14px;
+        }
+        
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px 16px;
+            }
+            
+            .hero {
+                padding: 40px 0;
+            }
+            
+            .features {
+                grid-template-columns: 1fr;
+                padding: 40px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Stela Investama Digital</div>
+                <div class="header-buttons">
+                    <a href="/auth" class="btn btn-secondary">Login</a>
+                    <a href="/auth?signup" class="btn btn-primary">Mulai Sekarang</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Website Segala Keperluan<br>dalam Hitungan Menit</h1>
+            <p>Drag-and-drop builder. AI-powered. Unlimited subdomain. Harga menyesuaikan budget klien.</p>
+            <div class="header-buttons" style="justify-content: center;">
+                <a href="/builder" class="btn btn-primary">Coba Gratis</a>
+                <a href="/demo" class="btn btn-secondary">Lihat Demo</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Features Bento Grid -->
+    <section class="features">
+        <div class="bento-card">
+            <div class="feature-icon">🎨</div>
+            <h3>AI Builder</h3>
+            <p>Ketik deskripsi, AI langsung generate website lengkap dengan desain profesional.</p>
+        </div>
+        
+        <div class="bento-card">
+            <div class="feature-icon">📦</div>
+            <h3>Template Premium</h3>
+            <p>Ratusan template siap pakai untuk segala keperluan bisnis Anda.</p>
+        </div>
+        
+        <div class="bento-card">
+            <div class="feature-icon">🚀</div>
+            <h3>Unlimited Subdomain</h3>
+            <p>Buat website tanpa batas dengan subdomain jabarku.biz.id.</p>
+        </div>
+        
+        <div class="bento-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Drag-and-Drop</h3>
+            <p>Edit website dengan mudah, tidak perlu coding sama sekali.</p>
+        </div>
+        
+        <div class="bento-card">
+            <div class="feature-icon">🔒</div>
+            <h3>Secure & Fast</h3>
+            <p>Cloudflare CDN + SSL otomatis. Loading cepat, keamanan terjamin.</p>
+        </div>
+        
+        <div class="bento-card">
+            <div class="feature-icon">💬</div>
+            <h3>Support 24/7</h3>
+            <p>Tim support siap membantu Anda kapan saja via WhatsApp.</p>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© Stela Investama Digital - Jabarku</p>
+        </div>
+    </footer>
+    
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/6281235324148" class="floating-whatsapp" target="_blank" rel="noopener">
+        <img src="https://cdn.jsdelivr.net/npm/floating-whatsapp-button-widget@1.0.0/assets/whatsapp.svg" alt="WhatsApp" style="width: 48px; height: 48px;">
+        <span style="background: #25D366; color: white; padding: 8px 16px; border-radius: 20px; font-weight: 600; margin-left: 12px;">Chat Kami</span>
+    </a>
+    
+    <script>
+        // Initialize WhatsApp Float
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Stela Investama Digital - Website Loaded');
+        });
+    </script>
+</body>
+</html>
